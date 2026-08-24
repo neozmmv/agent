@@ -12,4 +12,10 @@ To run:
 bun run index.ts
 ```
 
-This project was created using `bun init` in bun v1.4.0. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+ESP API:
+
+```
+mpremote fs cp esp_api.py :main.py
+mpremote reset
+mpremote
+```
